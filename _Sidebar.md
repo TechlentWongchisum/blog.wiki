@@ -4,7 +4,7 @@
 
 [工作](https://github.com/TechlentWongchisum/blog/wiki/%E5%B7%A5%E4%BD%9C)
 
-杂谈
+[杂谈](https://github.com/TechlentWongchisum/blog/wiki/%E6%9D%82%E8%B0%88)
 
 [关于我](https://github.com/TechlentWongchisum/blog/wiki/%E5%85%B3%E4%BA%8E%E6%88%91)
 
