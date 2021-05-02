@@ -4,7 +4,7 @@
 
 学习
 
-工作
+[工作](https://github.com/TechlentWongchisum/blog/wiki/%E5%B7%A5%E4%BD%9C)
 
 杂谈
 
